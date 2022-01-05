@@ -5,9 +5,17 @@ This repository contains all the necessary Files to run this Task using psychopy
 Go to the [installation page](installation-page) to install the PsychoPY
 
 # How to run
-1) Open PsychoPy
-2) Open the `StimTool.py` File
-3) Enter Subject ID (no spaces), Administrator ID (any letter), Choose 'Free' for Experiment Order. Press OK
+
+1) Open PsychoPy3 Runner View
+2) Add the File `StimTool.py` by clicking the green plus button.
+3) Highlight the StimTool.py file and click the green button to run the script.
+4) A dialogue will open to enter the information below:
+   * Subject ID (no spaces)
+   * Administrator ID (any  2 letter for initials)
+   * Choose 'JustIA_Practice.TL' for Experiment Order.
+
+   Press OK to continue
+
 4) Select `Interoceptive Awareness` for Program. Press Ok to continue
 5) Under Run Number, select an 'RP' for practice Run or any 'R1' for the actual run.
 6) Use the number on the keyboard to press selection.
