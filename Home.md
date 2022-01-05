@@ -16,9 +16,7 @@ Go to the [installation page](installation) to install the PsychoPY
 
    Press OK to continue
 
-4) Select `Interoceptive Awareness` for Program. Press Ok to continue
-5) Under Run Number, select an 'RP' for practice Run or any 'R1' for the actual run.
-6) Use the number on the keyboard to press selection.
+6) Use the number on the keyboard to make responses.
 
 
 Experiment Order depends on sessions
