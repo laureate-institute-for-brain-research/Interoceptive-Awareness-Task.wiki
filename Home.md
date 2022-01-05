@@ -2,7 +2,7 @@
 This repository contains all the necessary Files to run this Task using psychopy.
 
 # Installation
-Go to the [installation page](#installation-page) to install the PsychoPY
+Go to the [installation page](installation-page) to install the PsychoPY
 
 # How to run
 1) Open PsychoPy
