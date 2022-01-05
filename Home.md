@@ -20,6 +20,11 @@ Go to the [installation page](installation) to install the PsychoPY
 5) Under Run Number, select an 'RP' for practice Run or any 'R1' for the actual run.
 6) Use the number on the keyboard to press selection.
 
+
+Experiment Order depends on sessions
+- JustIA_PRACTICE.TL refers to the practice session
+- JustIA_SCAN.TL refers to the scan session
+
 # Buttons
 This task utilizes a button box but if you do not have a button box, use the numbers on the keybard.
 - '1' = blue button
@@ -29,7 +34,9 @@ This task utilizes a button box but if you do not have a button box, use the num
  
 
 # Output Files
-The output is a csv file in the `data` directory
+The output is a csv file in the `C:\StimToolData\` directory
+This output location can be set in the *.PARAMS* files.
+
 # Issues
 If there are issues please submit a ticket or email jtouthang@libr.net
 
